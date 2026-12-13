@@ -29,6 +29,7 @@ Source for Matt Wyskiel's personal website and its AWS deployment.
 
 - **Blog**: Stories and articles powered by Contentful CMS
 - **Music**: Personal music projects and mixes
+- **Roon Wrapped** (`/wrapped`): Public edition of Matt's 2026 listening recap from Roon, using the same aggregate data as the private Whiskey dashboard (`@whiskey/web-ui/components/wrapped/`) with copy written for visitors unfamiliar with his setup.
 - **Contact**: Get in touch page
 - **Responsive Design**: Mobile-first approach with Tailwind CSS
 - **Now listening**: A bottom-right Roon playback card on website pages; hidden when idle or unavailable. The `/obs/now-listening` page provides the same card on a transparent canvas for an OBS Browser source (520 × 180). It uses the public Whiskey API and needs no Last.fm credentials. See [Now listening](../../docs/services/roon/now-listening.md) for OBS setup, privacy, local API setup, and rollout.
@@ -100,6 +101,7 @@ Open [http://localhost:3000](http://localhost:3000) to view the site.
 │   │   │   ├── music/    # Music showcase page
 │   │   │   ├── projects/ # Portfolio index and project pages
 │   │   │   ├── stories/  # Blog index and [slug] pages
+│   │   │   ├── wrapped/  # Public 2026 Roon Wrapped listening recap
 │   │   │   ├── error.tsx # Website error panel
 │   │   │   ├── loading.tsx # Website loading skeleton
 │   │   │   ├── layout.tsx # Header, footer, theme, and floating card

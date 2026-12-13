@@ -101,6 +101,9 @@ export default function Home() {
                 Live streams on ywithaw
               </ProjectLink>
             </li>
+            <li>
+              <ProjectLink href="/wrapped">2026 Roon Wrapped</ProjectLink>
+            </li>
           </ul>
         </ProjectSection>
 
