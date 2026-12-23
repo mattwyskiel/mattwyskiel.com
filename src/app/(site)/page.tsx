@@ -1,3 +1,4 @@
+import { SignalWave } from "@whiskey/web-ui/components/brand/signal-wave";
 import { WhiskeyLogo } from "@whiskey/web-ui/components/brand/whiskey-logo";
 import { Skeleton } from "@whiskey/web-ui/components/ui/skeleton";
 import type { Metadata } from "next";
@@ -40,9 +41,14 @@ export default function Home() {
     <div className="min-h-screen bg-background">
       <main className="container mx-auto max-w-4xl px-4 py-10">
         <header className="mb-20 pt-6 md:mb-24 md:pt-10">
-          <h1 className="text-5xl font-semibold tracking-tight md:text-7xl">
-            Hey, I'm Matt.
-          </h1>
+          <div className="flex items-center justify-between gap-4">
+            <h1 className="text-5xl font-semibold tracking-tight md:text-7xl">
+              Hey, I'm Matt.
+            </h1>
+            <div className="hidden w-[32%] shrink-0 sm:block">
+              <SignalWave />
+            </div>
+          </div>
           <p className="mt-8 max-w-3xl text-2xl leading-snug text-balance md:text-3xl md:leading-snug">
             I build software, as a career and as a hobby. I collect and archive
             all kinds of media. I'm a music lover &amp; mixer &amp; snob. All in
