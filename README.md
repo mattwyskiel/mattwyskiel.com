@@ -195,12 +195,11 @@ Production deploys only through GitHub Actions after a pull request merges to
 
 ### Environment Variables
 
-Set the following environment variables in your Pulumi configuration:
-
-```bash
-pulumi config set CONTENTFUL_SPACE_ID your_space_id
-pulumi config set CONTENTFUL_ACCESS_TOKEN your_access_token
-```
+The Pulumi program reads `CONTENTFUL_SPACE_ID` and `CONTENTFUL_ACCESS_TOKEN`
+from the process environment. Infisical supplies them locally, and GitHub Actions
+secrets supply them in production. The deployment stops if either value is
+missing. The program marks the token as a Pulumi secret. Do not store it with
+`pulumi config set`.
 
 ## Contributing
 

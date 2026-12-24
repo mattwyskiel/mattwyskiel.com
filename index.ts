@@ -9,6 +9,12 @@ const resourceNameBase = siteName;
 const cloudfrontFunctionName =
   stack === "prod" ? "site-cloudfront-function-0c54d6a" : undefined;
 
+const requireEnv = (name: string) => {
+  const value = process.env[name];
+  if (!value) throw new Error(`${name} is required to deploy mattwyskiel.com`);
+  return value;
+};
+
 const site = new NextJsSite(siteName, {
   path: "src",
   cache: {
@@ -16,8 +22,10 @@ const site = new NextJsSite(siteName, {
     serverCachePolicyId: coreApi.getOutput("opennextServerCachePolicyId"),
   },
   environment: {
-    CONTENTFUL_SPACE_ID: process.env.CONTENTFUL_SPACE_ID || "",
-    CONTENTFUL_ACCESS_TOKEN: process.env.CONTENTFUL_ACCESS_TOKEN || "",
+    CONTENTFUL_SPACE_ID: requireEnv("CONTENTFUL_SPACE_ID"),
+    CONTENTFUL_ACCESS_TOKEN: pulumi.secret(
+      requireEnv("CONTENTFUL_ACCESS_TOKEN"),
+    ),
     NEXT_PUBLIC_STACK: stack,
   },
   oldName: ["mattwyskiel-dotcom", "site"],

@@ -3,6 +3,7 @@
   "main": "index.ts",
   "private": true,
   "scripts": {
+    "test": "bun test ./index.test.ts",
     "typecheck": "bun check",
     "typecheck:watch": "turbo watch typecheck --filter=mattwyskiel-dotcom",
     "deploy": "pulumi up --stack prod -y",
