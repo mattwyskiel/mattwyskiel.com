@@ -10,6 +10,7 @@ import {
 import { cn } from "@whiskey/web-ui/lib/utils";
 import { Headphones } from "lucide-react";
 import { useEffect, useState } from "react";
+
 import { watchNowListening } from "@/lib/now-listening";
 
 type Presentation = "floating" | "overlay";

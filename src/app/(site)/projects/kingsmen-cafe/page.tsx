@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+
 import {
   BuiltWith,
   FeatureList,
@@ -9,6 +10,7 @@ import {
   ProjectStatus,
   Prose,
 } from "@/components/project-page";
+
 import homeScreen from "./images/home-screen-2018.webp";
 
 const description =

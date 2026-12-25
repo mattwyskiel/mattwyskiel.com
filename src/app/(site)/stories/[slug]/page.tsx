@@ -1,10 +1,10 @@
 import { Skeleton } from "@whiskey/web-ui/components/ui/skeleton";
 import type { Metadata, ResolvingMetadata } from "next";
 import { notFound } from "next/navigation";
-
 import { Suspense } from "react";
 import Markdown from "react-markdown";
 import rehypeRaw from "rehype-raw";
+
 import { BackLink } from "@/components/back-link";
 import { getPostBySlug } from "@/lib/contentful";
 import { markdownComponents } from "@/lib/markdown-components";

@@ -1,6 +1,8 @@
 import { describe, expect, test } from "bun:test";
+
 import { Recap } from "@whiskey/web-ui/components/wrapped/recap";
 import { renderToStaticMarkup } from "react-dom/server";
+
 import WrappedPage from "./page";
 
 function anchors(html: string) {

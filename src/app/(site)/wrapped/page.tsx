@@ -1,6 +1,7 @@
 import { Recap } from "@whiskey/web-ui/components/wrapped/recap";
 import "@whiskey/web-ui/components/wrapped/wrapped.css";
 import type { Metadata } from "next";
+
 import { aListOrigin } from "@/lib/mixes";
 
 const description =

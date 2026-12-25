@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+
 import { NowListening } from "@/components/now-listening";
 import { nowListeningEndpoint } from "@/lib/now-listening-endpoint";
 

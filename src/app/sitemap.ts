@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+
 import { getPosts } from "@/lib/contentful";
 import { allProjects, archivedProjects } from "@/lib/projects";
 

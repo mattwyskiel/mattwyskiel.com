@@ -1,6 +1,7 @@
 import { WhiskeyLogo } from "@whiskey/web-ui/components/brand/whiskey-logo";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+
 import {
   FeatureList,
   ProjectFigure,
@@ -11,6 +12,7 @@ import {
   ProjectStatus,
   Prose,
 } from "@/components/project-page";
+
 import assistantDark from "./images/assistant-old-fashioned-dark.webp";
 import assistantLight from "./images/assistant-old-fashioned-light.webp";
 import nowListeningDark from "./images/now-listening-dark.webp";

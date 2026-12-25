@@ -1,5 +1,7 @@
 import { afterEach, expect, test } from "bun:test";
+
 import type { RoonNowListening } from "@whiskey/contracts/apis/roon";
+
 import { watchNowListening } from "./now-listening";
 
 class Visibility extends EventTarget {

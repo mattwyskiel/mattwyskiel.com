@@ -3,6 +3,7 @@ import { Skeleton } from "@whiskey/web-ui/components/ui/skeleton";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
+
 import { BackLink } from "@/components/back-link";
 import { getPosts } from "@/lib/contentful";
 

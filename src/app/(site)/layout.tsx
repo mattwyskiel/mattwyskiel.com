@@ -4,6 +4,7 @@ import { PersonalSiteHeader } from "@whiskey/web-ui/components/site/personal-sit
 import { cacheLife } from "next/cache";
 import Link from "next/link";
 import { type ReactNode, Suspense } from "react";
+
 import { ModeToggle } from "@/components/ModeToggle";
 import { NowListening } from "@/components/now-listening";
 import { PersonalSiteBrandIcon } from "@/components/personal-site-brand-icon";

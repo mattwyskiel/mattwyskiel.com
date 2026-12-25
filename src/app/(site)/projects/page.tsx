@@ -2,6 +2,7 @@ import { WhiskeyLogo } from "@whiskey/web-ui/components/brand/whiskey-logo";
 import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
+
 import {
   ProjectLink,
   ProjectPage,

@@ -2,6 +2,7 @@ import { ArrowUpRight } from "lucide-react";
 import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
+
 import { BackLink } from "@/components/back-link";
 
 export interface ProjectLinkItem {

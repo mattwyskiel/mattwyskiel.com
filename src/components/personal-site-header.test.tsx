@@ -1,4 +1,5 @@
 import { expect, test } from "bun:test";
+
 import { PersonalSiteHeader } from "@whiskey/web-ui/components/site/personal-site-header";
 import Link from "next/link";
 import { renderToStaticMarkup } from "react-dom/server";

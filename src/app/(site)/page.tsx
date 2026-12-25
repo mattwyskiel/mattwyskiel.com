@@ -4,6 +4,7 @@ import { Skeleton } from "@whiskey/web-ui/components/ui/skeleton";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
+
 import { MixShelf } from "@/components/mix-shelf";
 import { ProjectLink, ProjectSection } from "@/components/project-page";
 import { getPosts } from "@/lib/contentful";

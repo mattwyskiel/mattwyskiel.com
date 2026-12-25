@@ -1,7 +1,10 @@
 import { describe, expect, test } from "bun:test";
+
 import { renderToStaticMarkup } from "react-dom/server";
+
 import { ProjectLink } from "@/components/project-page";
 import { allProjects, archivedProjects } from "@/lib/projects";
+
 import AListPage from "./a-list/page";
 import KingsmenCafePage from "./kingsmen-cafe/page";
 import MattWyskielComPage from "./mattwyskiel-com/page";

@@ -2,6 +2,7 @@ import { Button } from "@whiskey/web-ui/components/ui/button";
 import { Play } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
+
 import { BackLink } from "@/components/back-link";
 
 export const metadata: Metadata = {

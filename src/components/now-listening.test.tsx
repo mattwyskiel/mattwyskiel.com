@@ -1,6 +1,8 @@
 import { expect, test } from "bun:test";
+
 import type { RoonNowListening } from "@whiskey/contracts/apis/roon";
 import { renderToStaticMarkup } from "react-dom/server";
+
 import { NowListeningCard } from "./now-listening";
 
 const summary: RoonNowListening = {

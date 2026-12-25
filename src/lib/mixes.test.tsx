@@ -1,6 +1,9 @@
 import { expect, test } from "bun:test";
+
 import { renderToStaticMarkup } from "react-dom/server";
+
 import { MixShelf } from "@/components/mix-shelf";
+
 import { selectLatestMixes } from "./mixes";
 
 const origin = "https://a-list.example";
